@@ -223,7 +223,7 @@
 <footer>
   <p><strong style="color:var(--dourado2)">May Parfum</strong> · Perfumes Amakha Paris sob encomenda<br>
   Pedidos pelo WhatsApp <a href="https://wa.me/5516992005655">(16) 99200-5655</a> · Instagram <a href="https://instagram.com/_mayparfum">@_mayparfum</a><br>
-  Sertãozinho/SP · Pedidos a partir de R$ 150: entrega em até 3 dias úteis</p>
+  Sertãozinho/SP · Enviamos pra todo o Brasil · A partir de R$ 150, frete grátis pro estado de SP</p>
 </footer>
 
 <button class="flutuante" id="flutuante" onclick="abrirSacola()">🧺 Ver sacola · <span id="flutuante-total">R$ 0,00</span></button>
@@ -271,7 +271,7 @@
         <label>Resumo do pedido (é esse texto que a Maiane recebe — e cola direto no painel dela):</label>
         <textarea id="texto-resumo" readonly></textarea>
       </div>
-      <p class="nota">O pagamento e o prazo são confirmados pela Maiane na conversa. Pedidos a partir de R$ 150 têm entrega em até 3 dias úteis.</p>
+      <p class="nota">O pagamento, o frete e o prazo são confirmados pela Maiane na conversa. A partir de R$ 150, o frete é grátis pra todo o estado de São Paulo; em Sertãozinho, dá pra negociar a retirada.</p>
     </div>
   </div>
 </section>
@@ -619,10 +619,10 @@ function atualizarSacola(){
   const pct = Math.min(100, Math.round(total / 150 * 100));
   if(total >= 150){
     prog.className = 'progresso ok';
-    prog.innerHTML = `✨ Seu pedido passou de R$ 150 — ele entra no prazo de entrega de <b>até 3 dias úteis</b>.<div class="barra"><i style="width:100%"></i></div>`;
+    prog.innerHTML = `✨ Seu pedido passou de R$ 150 — <b>frete grátis pra todo o estado de São Paulo</b>!<div class="barra"><i style="width:100%"></i></div>`;
   } else {
     prog.className = 'progresso';
-    prog.innerHTML = `Faltam <b>${fmt(150 - total)}</b> pra seu pedido entrar no prazo de entrega de até 3 dias úteis (vale pra pedidos a partir de R$ 150).<div class="barra"><i style="width:${pct}%"></i></div>`;
+    prog.innerHTML = `Faltam <b>${fmt(150 - total)}</b> pro <b>frete grátis no estado de SP</b> (vale pra pedidos a partir de R$ 150).<div class="barra"><i style="width:${pct}%"></i></div>`;
   }
   document.getElementById('texto-resumo').value = vazia ? '' : montarMensagem();
 }
