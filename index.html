@@ -190,6 +190,7 @@
       <button class="chip" data-ocasiao="Diurno" onclick="setOcasiao('Diurno')">Para o dia</button>
       <button class="chip" data-ocasiao="Noturno" onclick="setOcasiao('Noturno')">Para a noite</button>
     </div>
+    <div class="chips" id="chips-familia" style="display:none"></div>
   </div>
 </div>
 
@@ -311,6 +312,10 @@ const norm = s => (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f
 const MAIS_VENDIDOS = ['mp-42','mp-29','mp-7','mp-61','mp-19','mp-80','mp-95','mp-73','mp-1','mp-3'];
 let vista = 'home';
 let ocasiaoFiltro = 'todos';
+let familiaFiltro = 'todos';
+/* Famílias olfativas canônicas (campo familia de cada perfume, classificado
+   pela fragrância de inspiração). A ordem aqui é a ordem dos chips. */
+const FAMILIAS = ['Cítrico', 'Amadeirado', 'Doce', 'Floral', 'Frutal', 'Fresco', 'Especiado'];
 const VISTAS = {
   completo:  { titulo: 'Catálogo completo', sub: 'Todos os perfumes de 15ml — e, no fim da página, os demais produtos May Parfum. Clássicos R$ 35 · Linha Árabe R$ 50.' },
   feminino:  { titulo: 'Femininos', sub: 'Perfumes de 15ml femininos, frasco de bolso pra levar na bolsa. Clássicos R$ 35 · Linha Árabe R$ 50.' },
@@ -360,14 +365,46 @@ function itensSacola(){ return sacola.reduce((s, i) => s + i.qtd, 0); }
 
 function setOcasiao(f){
   ocasiaoFiltro = f;
-  document.querySelectorAll('.chip').forEach(ch => ch.classList.toggle('ativo', ch.dataset.ocasiao === f));
+  document.querySelectorAll('#chips .chip').forEach(ch => ch.classList.toggle('ativo', ch.dataset.ocasiao === f));
+  renderizar();
+}
+
+/* Base de perfumes da vista (sem busca/ocasião/família) — usada nos chips e na grade */
+function baseDaVista(v){
+  let lista = PRODUTOS.perfumes;
+  if(v === 'feminino') lista = lista.filter(p => p.genero === 'feminino');
+  else if(v === 'masculino') lista = lista.filter(p => p.genero === 'masculino');
+  else if(v === 'arabe') lista = lista.filter(p => p.arabe);
+  else if(v === 'extras') lista = [];
+  return lista;
+}
+
+function renderizarChipsFamilia(){
+  const box = document.getElementById('chips-familia');
+  const base = baseDaVista(vista);
+  if(!base.length){ box.style.display = 'none'; box.innerHTML = ''; return; }
+  box.style.display = 'flex';
+  let html = `<button class="chip ${familiaFiltro === 'todos' ? 'ativo' : ''}" data-familia="todos" onclick="setFamilia('todos')">Todas as fragrâncias · ${base.length}</button>`;
+  for(const f of FAMILIAS){
+    const n = base.filter(p => p.familia === f).length;
+    if(!n) continue;
+    html += `<button class="chip ${familiaFiltro === f ? 'ativo' : ''}" data-familia="${f}" onclick="setFamilia('${f}')">${f} · ${n}</button>`;
+  }
+  box.innerHTML = html;
+}
+
+function setFamilia(f){
+  familiaFiltro = f;
+  renderizarChipsFamilia();
   renderizar();
 }
 
 function abrirVista(v){
   vista = v;
   ocasiaoFiltro = 'todos';
-  document.querySelectorAll('.chip').forEach(ch => ch.classList.toggle('ativo', ch.dataset.ocasiao === 'todos'));
+  familiaFiltro = 'todos';
+  document.querySelectorAll('#chips .chip').forEach(ch => ch.classList.toggle('ativo', ch.dataset.ocasiao === 'todos'));
+  renderizarChipsFamilia();
   document.getElementById('vista-home').style.display = 'none';
   document.getElementById('vista-categoria').style.display = 'block';
   document.getElementById('busca-wrap').style.display = 'block';
@@ -388,7 +425,7 @@ function voltarInicio(){
 
 function combina(p, q){
   if(!q) return true;
-  const alvo = norm(p.nome + ' ' + p.ref + ' ' + p.familia + ' ' + p.ocasiao);
+  const alvo = norm(p.nome + ' ' + p.ref + ' ' + p.familia + ' ' + p.familiaDesc + ' ' + p.ocasiao);
   return q.split(/\s+/).filter(Boolean).every(t => alvo.includes(t));
 }
 
@@ -399,7 +436,7 @@ function cardPerfume(p){
     <div class="corpo">
       <h3>${p.nome}</h3>
       <p class="ref">Inspirado em <b>${p.ref}</b></p>
-      <p class="meta">${p.familia} · ${p.ocasiao === 'Dia e Noite' ? 'Dia e noite' : p.ocasiao}</p>
+      <p class="meta">${p.familiaDesc} · ${p.ocasiao === 'Dia e Noite' ? 'Dia e noite' : p.ocasiao}</p>
       <div class="preco">${fmt(p.preco)}<small>sob encomenda</small></div>
       ${n === 0
         ? `<button class="btn-add" onclick="adicionar('${p.id}','')">Adicionar à sacola</button>`
@@ -433,14 +470,13 @@ function renderizar(){
   if(vista === 'home') return;
   const soExtras = vista === 'extras';
   document.getElementById('secao-perfumes').style.display = soExtras ? 'none' : 'block';
-  document.getElementById('secao-extras').style.display = (vista === 'completo' || soExtras) ? 'block' : 'none';
+  /* Extras não têm família: aparecem no Completo só sem subfiltro ativo */
+  document.getElementById('secao-extras').style.display = (soExtras || (vista === 'completo' && familiaFiltro === 'todos')) ? 'block' : 'none';
   if(soExtras){ renderizarExtras(); return; }
   const q = norm(document.getElementById('campo-busca').value.trim());
   const grade = document.getElementById('grade-perfumes');
-  let lista = PRODUTOS.perfumes;
-  if(vista === 'feminino') lista = lista.filter(p => p.genero === 'feminino');
-  else if(vista === 'masculino') lista = lista.filter(p => p.genero === 'masculino');
-  else if(vista === 'arabe') lista = lista.filter(p => p.arabe);
+  let lista = baseDaVista(vista);
+  if(familiaFiltro !== 'todos') lista = lista.filter(p => p.familia === familiaFiltro);
   if(ocasiaoFiltro === 'Diurno' || ocasiaoFiltro === 'Noturno') lista = lista.filter(p => p.ocasiao === ocasiaoFiltro || p.ocasiao === 'Dia e Noite');
   lista = lista.filter(p => combina(p, q));
   document.getElementById('contador').textContent = lista.length + (lista.length === 1 ? ' perfume' : ' perfumes');
@@ -491,7 +527,7 @@ function abrirDetalhe(id){
       <figure><img src="${p.fotoInsp}" alt="Inspiração ${p.ref}"><figcaption>Inspiração: ${p.ref}</figcaption></figure>
     </div>
     <h3 class="serif">${p.nome} <span style="font-size:18px;color:var(--suave)">15ml</span></h3>
-    <p class="vibe">Inspirado em <b style="color:var(--creme)">${p.ref}</b> · ${p.familia} · ${p.ocasiao === 'Dia e Noite' ? 'Dia e noite' : p.ocasiao}</p>
+    <p class="vibe">Inspirado em <b style="color:var(--creme)">${p.ref}</b> · ${p.familiaDesc} · ${p.ocasiao === 'Dia e Noite' ? 'Dia e noite' : p.ocasiao}</p>
     <p class="vibe">${p.vibe}</p>
     <div class="piramide">
       <div><b>Saída</b>${p.notas.saida}</div>

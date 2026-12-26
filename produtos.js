@@ -11,7 +11,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": true,
    "preco": 50,
-   "familia": "Oriental Floral Especiada",
+   "familia": "Floral",
    "ocasiao": "Noturno",
    "vibe": "Intenso, luxuoso e envolvente — rastro poderoso que vira assinatura.",
    "notas": {
@@ -21,7 +21,8 @@ const PRODUTOS = {
    },
    "destaque": true,
    "foto": "frascos/mp-1-amakha.webp",
-   "fotoInsp": "frascos/mp-1-inspiracao.webp"
+   "fotoInsp": "frascos/mp-1-inspiracao.webp",
+   "familiaDesc": "Oriental Floral Especiada"
   },
   {
    "id": "mp-2",
@@ -32,7 +33,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": true,
    "preco": 50,
-   "familia": "Floral Opulento",
+   "familia": "Floral",
    "ocasiao": "Noturno",
    "vibe": "Buquê árabe majestoso e sedutor com fundo cremoso de baunilha e almíscar.",
    "notas": {
@@ -42,7 +43,8 @@ const PRODUTOS = {
    },
    "destaque": true,
    "foto": "frascos/mp-2-amakha.webp",
-   "fotoInsp": "frascos/mp-2-inspiracao.webp"
+   "fotoInsp": "frascos/mp-2-inspiracao.webp",
+   "familiaDesc": "Floral Opulento"
   },
   {
    "id": "mp-3",
@@ -53,7 +55,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": true,
    "preco": 50,
-   "familia": "Oriental Gourmand",
+   "familia": "Doce",
    "ocasiao": "Dia e Noite",
    "vibe": "Cremoso, adocicado e ultra feminino — um dos árabes mais desejados do mundo.",
    "notas": {
@@ -63,7 +65,8 @@ const PRODUTOS = {
    },
    "destaque": true,
    "foto": "frascos/mp-3-amakha.webp",
-   "fotoInsp": "frascos/mp-3-inspiracao.webp"
+   "fotoInsp": "frascos/mp-3-inspiracao.webp",
+   "familiaDesc": "Oriental Gourmand"
   },
   {
    "id": "mp-4",
@@ -74,7 +77,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": true,
    "preco": 50,
-   "familia": "Oriental Especiado",
+   "familia": "Especiado",
    "ocasiao": "Noturno",
    "vibe": "Intenso, especiado e magnético — presença marcante para noites especiais.",
    "notas": {
@@ -84,7 +87,8 @@ const PRODUTOS = {
    },
    "destaque": true,
    "foto": "frascos/mp-4-amakha.webp",
-   "fotoInsp": "frascos/mp-4-inspiracao.webp"
+   "fotoInsp": "frascos/mp-4-inspiracao.webp",
+   "familiaDesc": "Oriental Especiado"
   },
   {
    "id": "mp-5",
@@ -95,7 +99,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": true,
    "preco": 50,
-   "familia": "Oriental Especiado",
+   "familia": "Especiado",
    "ocasiao": "Dia e Noite",
    "vibe": "Vibrante e sofisticado, equilibra frescor frutado com âmbar e especiarias.",
    "notas": {
@@ -105,7 +109,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-5-amakha.webp",
-   "fotoInsp": "frascos/mp-5-inspiracao.webp"
+   "fotoInsp": "frascos/mp-5-inspiracao.webp",
+   "familiaDesc": "Oriental Especiado"
   },
   {
    "id": "mp-6",
@@ -116,7 +121,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": true,
    "preco": 50,
-   "familia": "Amadeirado Especiado",
+   "familia": "Amadeirado",
    "ocasiao": "Dia e Noite",
    "vibe": "Rastro esfumaçado e frutado icônico de alta projeção e elogios garantidos.",
    "notas": {
@@ -126,7 +131,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-6-amakha.webp",
-   "fotoInsp": "frascos/mp-6-inspiracao.webp"
+   "fotoInsp": "frascos/mp-6-inspiracao.webp",
+   "familiaDesc": "Amadeirado Especiado"
   },
   {
    "id": "mp-7",
@@ -137,7 +143,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Ambarado Suave",
+   "familia": "Doce",
    "ocasiao": "Noturno",
    "vibe": "Sedutor, envolvente e algodoado — perfeito para encontros e noites.",
    "notas": {
@@ -147,7 +153,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-7-amakha.webp",
-   "fotoInsp": "frascos/mp-7-inspiracao.webp"
+   "fotoInsp": "frascos/mp-7-inspiracao.webp",
+   "familiaDesc": "Ambarado Suave"
   },
   {
    "id": "mp-8",
@@ -158,7 +165,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Ambarado",
+   "familia": "Doce",
    "ocasiao": "Dia e Noite",
    "vibe": "Festivo, moderno e envolvente com toque cremoso de baunilha e rum.",
    "notas": {
@@ -168,7 +175,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-8-amakha.webp",
-   "fotoInsp": "frascos/mp-8-inspiracao.webp"
+   "fotoInsp": "frascos/mp-8-inspiracao.webp",
+   "familiaDesc": "Floral Ambarado"
   },
   {
    "id": "mp-9",
@@ -179,7 +187,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Frutal",
+   "familia": "Floral",
    "ocasiao": "Dia e Noite",
    "vibe": "Efervescente, alegre e sofisticado com acorde de champanhe rosé.",
    "notas": {
@@ -189,7 +197,8 @@ const PRODUTOS = {
    },
    "destaque": true,
    "foto": "frascos/mp-9-amakha.webp",
-   "fotoInsp": "frascos/mp-9-inspiracao.webp"
+   "fotoInsp": "frascos/mp-9-inspiracao.webp",
+   "familiaDesc": "Floral Frutal"
   },
   {
    "id": "mp-10",
@@ -210,7 +219,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-10-amakha.webp",
-   "fotoInsp": "frascos/mp-10-inspiracao.webp"
+   "fotoInsp": "frascos/mp-10-inspiracao.webp",
+   "familiaDesc": "Floral"
   },
   {
    "id": "mp-11",
@@ -221,7 +231,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Frutado",
+   "familia": "Frutal",
    "ocasiao": "Diurno",
    "vibe": "Jovem, solar e vibrante para dias ensolarados e energia leve.",
    "notas": {
@@ -231,7 +241,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-11-amakha.webp",
-   "fotoInsp": "frascos/mp-11-inspiracao.webp"
+   "fotoInsp": "frascos/mp-11-inspiracao.webp",
+   "familiaDesc": "Floral Frutado"
   },
   {
    "id": "mp-12",
@@ -242,7 +253,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Oriental Floral",
+   "familia": "Doce",
    "ocasiao": "Noturno",
    "vibe": "Intenso, hipnótico e sensual com baunilha bourbon marcante.",
    "notas": {
@@ -252,7 +263,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-12-amakha.webp",
-   "fotoInsp": "frascos/mp-12-inspiracao.webp"
+   "fotoInsp": "frascos/mp-12-inspiracao.webp",
+   "familiaDesc": "Oriental Floral"
   },
   {
    "id": "mp-13",
@@ -263,7 +275,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Aquático",
+   "familia": "Fresco",
    "ocasiao": "Diurno",
    "vibe": "Refrescante, luminoso e natural como brisa do mar em dias quentes.",
    "notas": {
@@ -273,7 +285,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-13-amakha.webp",
-   "fotoInsp": "frascos/mp-13-inspiracao.webp"
+   "fotoInsp": "frascos/mp-13-inspiracao.webp",
+   "familiaDesc": "Floral Aquático"
   },
   {
    "id": "mp-14",
@@ -284,7 +297,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Ambarado",
+   "familia": "Doce",
    "ocasiao": "Dia e Noite",
    "vibe": "Elegância acolhedora com pralinê, frutas frescas e fundo acamurçado.",
    "notas": {
@@ -294,7 +307,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-14-amakha.webp",
-   "fotoInsp": "frascos/mp-14-inspiracao.webp"
+   "fotoInsp": "frascos/mp-14-inspiracao.webp",
+   "familiaDesc": "Floral Ambarado"
   },
   {
    "id": "mp-15",
@@ -305,7 +319,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Ambarado Amadeirado",
+   "familia": "Amadeirado",
    "ocasiao": "Noturno",
    "vibe": "Místico, poderoso e inesquecível com jasmim solar e âmbar branco.",
    "notas": {
@@ -315,7 +329,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-15-amakha.webp",
-   "fotoInsp": "frascos/mp-15-inspiracao.webp"
+   "fotoInsp": "frascos/mp-15-inspiracao.webp",
+   "familiaDesc": "Ambarado Amadeirado"
   },
   {
    "id": "mp-16",
@@ -326,7 +341,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Amadeirado Almíscar",
+   "familia": "Fresco",
    "ocasiao": "Dia e Noite",
    "vibe": "Compartilhável, limpo e intimista com lavanda, notas verdes e almíscar.",
    "notas": {
@@ -336,7 +351,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-16-amakha.webp",
-   "fotoInsp": "frascos/mp-16-inspiracao.webp"
+   "fotoInsp": "frascos/mp-16-inspiracao.webp",
+   "familiaDesc": "Floral Amadeirado Almíscar"
   },
   {
    "id": "mp-17",
@@ -347,7 +363,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Ambarado Gourmand",
+   "familia": "Doce",
    "ocasiao": "Noturno",
    "vibe": "Gourmand icônico e marcante que deixa rastro doce por onde passa.",
    "notas": {
@@ -357,7 +373,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-17-amakha.webp",
-   "fotoInsp": "frascos/mp-17-inspiracao.webp"
+   "fotoInsp": "frascos/mp-17-inspiracao.webp",
+   "familiaDesc": "Ambarado Gourmand"
   },
   {
    "id": "mp-18",
@@ -368,7 +385,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Ambarado",
+   "familia": "Floral",
    "ocasiao": "Noturno",
    "vibe": "Misterioso, dual e sofisticado — entre a pureza floral e o calor da baunilha.",
    "notas": {
@@ -378,7 +395,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-18-amakha.webp",
-   "fotoInsp": "frascos/mp-18-inspiracao.webp"
+   "fotoInsp": "frascos/mp-18-inspiracao.webp",
+   "familiaDesc": "Floral Ambarado"
   },
   {
    "id": "mp-19",
@@ -389,7 +407,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Ambarado",
+   "familia": "Doce",
    "ocasiao": "Noturno",
    "vibe": "Deusa moderna: baunilha salgada envolvente com presença imponente.",
    "notas": {
@@ -399,7 +417,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-19-amakha.webp",
-   "fotoInsp": "frascos/mp-19-inspiracao.webp"
+   "fotoInsp": "frascos/mp-19-inspiracao.webp",
+   "familiaDesc": "Floral Ambarado"
   },
   {
    "id": "mp-20",
@@ -420,7 +439,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-20-amakha.webp",
-   "fotoInsp": "frascos/mp-20-inspiracao.webp"
+   "fotoInsp": "frascos/mp-20-inspiracao.webp",
+   "familiaDesc": "Floral"
   },
   {
    "id": "mp-21",
@@ -431,7 +451,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Ambarado",
+   "familia": "Doce",
    "ocasiao": "Noturno",
    "vibe": "Feminilidade ousada, cremosa e adocicada com toque especiado.",
    "notas": {
@@ -441,7 +461,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-21-amakha.webp",
-   "fotoInsp": "frascos/mp-21-inspiracao.webp"
+   "fotoInsp": "frascos/mp-21-inspiracao.webp",
+   "familiaDesc": "Floral Ambarado"
   },
   {
    "id": "mp-22",
@@ -462,7 +483,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-22-amakha.webp",
-   "fotoInsp": "frascos/mp-22-inspiracao.webp"
+   "fotoInsp": "frascos/mp-22-inspiracao.webp",
+   "familiaDesc": "Floral"
   },
   {
    "id": "mp-23",
@@ -473,7 +495,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Frutado",
+   "familia": "Frutal",
    "ocasiao": "Diurno",
    "vibe": "Leve, tropical e refrescante — sensação ensolarada e descontraída.",
    "notas": {
@@ -483,7 +505,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-23-amakha.webp",
-   "fotoInsp": "frascos/mp-23-inspiracao.webp"
+   "fotoInsp": "frascos/mp-23-inspiracao.webp",
+   "familiaDesc": "Floral Frutado"
   },
   {
    "id": "mp-24",
@@ -494,7 +517,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Chipre Floral",
+   "familia": "Floral",
    "ocasiao": "Diurno",
    "vibe": "Floral moderno, limpo e luminoso para mulheres protagonistas.",
    "notas": {
@@ -504,7 +527,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-24-amakha.webp",
-   "fotoInsp": "frascos/mp-24-inspiracao.webp"
+   "fotoInsp": "frascos/mp-24-inspiracao.webp",
+   "familiaDesc": "Chipre Floral"
   },
   {
    "id": "mp-25",
@@ -515,7 +539,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Chipre Floral",
+   "familia": "Floral",
    "ocasiao": "Dia e Noite",
    "vibe": "Sofisticação parisiense clássica e versátil que transmite elegância imediata.",
    "notas": {
@@ -525,7 +549,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-25-amakha.webp",
-   "fotoInsp": "frascos/mp-25-inspiracao.webp"
+   "fotoInsp": "frascos/mp-25-inspiracao.webp",
+   "familiaDesc": "Chipre Floral"
   },
   {
    "id": "mp-26",
@@ -536,7 +561,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Ambarado",
+   "familia": "Floral",
    "ocasiao": "Noturno",
    "vibe": "Sensualidade clássica com flor de laranjeira, gengibre e baunilha.",
    "notas": {
@@ -546,7 +571,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-26-amakha.webp",
-   "fotoInsp": "frascos/mp-26-inspiracao.webp"
+   "fotoInsp": "frascos/mp-26-inspiracao.webp",
+   "familiaDesc": "Floral Ambarado"
   },
   {
    "id": "mp-27",
@@ -567,7 +593,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-27-amakha.webp",
-   "fotoInsp": "frascos/mp-27-inspiracao.webp"
+   "fotoInsp": "frascos/mp-27-inspiracao.webp",
+   "familiaDesc": "Floral"
   },
   {
    "id": "mp-28",
@@ -588,7 +615,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-28-amakha.webp",
-   "fotoInsp": "frascos/mp-28-inspiracao.webp"
+   "fotoInsp": "frascos/mp-28-inspiracao.webp",
+   "familiaDesc": "Floral"
   },
   {
    "id": "mp-29",
@@ -599,7 +627,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Gourmand",
+   "familia": "Doce",
    "ocasiao": "Noturno",
    "vibe": "Doce sofisticado e radiante — campeão absoluto de elogios.",
    "notas": {
@@ -609,7 +637,8 @@ const PRODUTOS = {
    },
    "destaque": true,
    "foto": "frascos/mp-29-amakha.webp",
-   "fotoInsp": "frascos/mp-29-inspiracao.webp"
+   "fotoInsp": "frascos/mp-29-inspiracao.webp",
+   "familiaDesc": "Floral Gourmand"
   },
   {
    "id": "mp-30",
@@ -620,7 +649,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Frutado Gourmand",
+   "familia": "Doce",
    "ocasiao": "Noturno",
    "vibe": "Caramelo cremoso envolvente com frutas suculentas para noites especiais.",
    "notas": {
@@ -630,7 +659,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-30-amakha.webp",
-   "fotoInsp": "frascos/mp-30-inspiracao.webp"
+   "fotoInsp": "frascos/mp-30-inspiracao.webp",
+   "familiaDesc": "Floral Frutado Gourmand"
   },
   {
    "id": "mp-31",
@@ -641,7 +671,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Suave",
+   "familia": "Floral",
    "ocasiao": "Dia e Noite",
    "vibe": "Clássico italiano equilibrado, feminino e atemporal.",
    "notas": {
@@ -651,7 +681,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-31-amakha.webp",
-   "fotoInsp": "frascos/mp-31-inspiracao.webp"
+   "fotoInsp": "frascos/mp-31-inspiracao.webp",
+   "familiaDesc": "Floral Suave"
   },
   {
    "id": "mp-32",
@@ -662,7 +693,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Cítrico Frutal",
+   "familia": "Cítrico",
    "ocasiao": "Diurno",
    "vibe": "Fresco, leve e energizante — perfeito para verão, calor e uso diário.",
    "notas": {
@@ -672,7 +703,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-32-amakha.webp",
-   "fotoInsp": "frascos/mp-32-inspiracao.webp"
+   "fotoInsp": "frascos/mp-32-inspiracao.webp",
+   "familiaDesc": "Cítrico Frutal"
   },
   {
    "id": "mp-33",
@@ -683,7 +715,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Oriental Floral",
+   "familia": "Floral",
    "ocasiao": "Noturno",
    "vibe": "Quente, aveludado e glamouroso com pêssego, lírio e baunilha.",
    "notas": {
@@ -693,7 +725,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-33-amakha.webp",
-   "fotoInsp": "frascos/mp-33-inspiracao.webp"
+   "fotoInsp": "frascos/mp-33-inspiracao.webp",
+   "familiaDesc": "Oriental Floral"
   },
   {
    "id": "mp-34",
@@ -704,7 +737,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Chipre Gourmand",
+   "familia": "Doce",
    "ocasiao": "Noturno",
    "vibe": "Doce poderoso de mel e gardênia com altíssima projeção noturna.",
    "notas": {
@@ -714,7 +747,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-34-amakha.webp",
-   "fotoInsp": "frascos/mp-34-inspiracao.webp"
+   "fotoInsp": "frascos/mp-34-inspiracao.webp",
+   "familiaDesc": "Chipre Gourmand"
   },
   {
    "id": "mp-35",
@@ -725,7 +759,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Ambarado",
+   "familia": "Floral",
    "ocasiao": "Noturno",
    "vibe": "Sensual, exótico e envolvente com romã, orquídea negra e âmbar.",
    "notas": {
@@ -735,7 +769,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-35-amakha.webp",
-   "fotoInsp": "frascos/mp-35-inspiracao.webp"
+   "fotoInsp": "frascos/mp-35-inspiracao.webp",
+   "familiaDesc": "Floral Ambarado"
   },
   {
    "id": "mp-36",
@@ -746,7 +781,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Chipre Floral",
+   "familia": "Floral",
    "ocasiao": "Dia e Noite",
    "vibe": "Sedutor e refinado, combina flor de laranjeira, gengibre e mel.",
    "notas": {
@@ -756,7 +791,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-36-amakha.webp",
-   "fotoInsp": "frascos/mp-36-inspiracao.webp"
+   "fotoInsp": "frascos/mp-36-inspiracao.webp",
+   "familiaDesc": "Chipre Floral"
   },
   {
    "id": "mp-37",
@@ -767,7 +803,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Amadeirado",
+   "familia": "Frutal",
    "ocasiao": "Dia e Noite",
    "vibe": "Moderno, divertido e viciante com manga suculenta, jasmim e baunilha.",
    "notas": {
@@ -777,7 +813,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-37-amakha.webp",
-   "fotoInsp": "frascos/mp-37-inspiracao.webp"
+   "fotoInsp": "frascos/mp-37-inspiracao.webp",
+   "familiaDesc": "Floral Amadeirado"
   },
   {
    "id": "mp-38",
@@ -788,7 +825,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Frutado Gourmand",
+   "familia": "Doce",
    "ocasiao": "Dia e Noite",
    "vibe": "Doce aveludado e encantador com lichia, cupcake e chocolate branco.",
    "notas": {
@@ -798,7 +835,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-38-amakha.webp",
-   "fotoInsp": "frascos/mp-38-inspiracao.webp"
+   "fotoInsp": "frascos/mp-38-inspiracao.webp",
+   "familiaDesc": "Floral Frutado Gourmand"
   },
   {
    "id": "mp-39",
@@ -809,7 +847,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Ambarado",
+   "familia": "Floral",
    "ocasiao": "Noturno",
    "vibe": "Exótico, botânico e magnético com ruibarbo verde e baunilha bourbon.",
    "notas": {
@@ -819,7 +857,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-39-amakha.webp",
-   "fotoInsp": "frascos/mp-39-inspiracao.webp"
+   "fotoInsp": "frascos/mp-39-inspiracao.webp",
+   "familiaDesc": "Floral Ambarado"
   },
   {
    "id": "mp-40",
@@ -840,7 +879,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-40-amakha.webp",
-   "fotoInsp": "frascos/mp-40-inspiracao.webp"
+   "fotoInsp": "frascos/mp-40-inspiracao.webp",
+   "familiaDesc": "Floral"
   },
   {
    "id": "mp-41",
@@ -851,7 +891,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Amadeirado",
+   "familia": "Floral",
    "ocasiao": "Dia e Noite",
    "vibe": "Clássico marcante de personalidade forte e elegância tradicional.",
    "notas": {
@@ -861,7 +901,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-41-amakha.webp",
-   "fotoInsp": "frascos/mp-41-inspiracao.webp"
+   "fotoInsp": "frascos/mp-41-inspiracao.webp",
+   "familiaDesc": "Floral Amadeirado"
   },
   {
    "id": "mp-42",
@@ -872,7 +913,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Oriental Floral",
+   "familia": "Doce",
    "ocasiao": "Noturno",
    "vibe": "Poderoso e sensual — combina flores brancas luminosas com cacau e fava tonka.",
    "notas": {
@@ -882,7 +923,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-42-amakha.webp",
-   "fotoInsp": "frascos/mp-42-inspiracao.webp"
+   "fotoInsp": "frascos/mp-42-inspiracao.webp",
+   "familiaDesc": "Oriental Floral"
   },
   {
    "id": "mp-43",
@@ -893,7 +935,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Oriental Floral",
+   "familia": "Doce",
    "ocasiao": "Dia e Noite",
    "vibe": "Versão mais luminosa e cremosa com doce de leite e ylang ylang.",
    "notas": {
@@ -903,7 +945,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-43-amakha.webp",
-   "fotoInsp": "frascos/mp-43-inspiracao.webp"
+   "fotoInsp": "frascos/mp-43-inspiracao.webp",
+   "familiaDesc": "Oriental Floral"
   },
   {
    "id": "mp-44",
@@ -914,7 +957,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Oriental Gourmand",
+   "familia": "Doce",
    "ocasiao": "Noturno",
    "vibe": "Doce irreverente e magnético com laranja amarga, rosa e baunilha.",
    "notas": {
@@ -924,7 +967,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-44-amakha.webp",
-   "fotoInsp": "frascos/mp-44-inspiracao.webp"
+   "fotoInsp": "frascos/mp-44-inspiracao.webp",
+   "familiaDesc": "Oriental Gourmand"
   },
   {
    "id": "mp-45",
@@ -935,7 +979,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Frutado",
+   "familia": "Frutal",
    "ocasiao": "Diurno",
    "vibe": "Fresco, suculento e vibrante com maçã verde crocante e pepino.",
    "notas": {
@@ -945,7 +989,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-45-amakha.webp",
-   "fotoInsp": "frascos/mp-45-inspiracao.webp"
+   "fotoInsp": "frascos/mp-45-inspiracao.webp",
+   "familiaDesc": "Floral Frutado"
   },
   {
    "id": "mp-46",
@@ -956,7 +1001,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Amadeirado",
+   "familia": "Doce",
    "ocasiao": "Dia e Noite",
    "vibe": "Radiante e sedutor com toque de gengibre, mel e âmbar cremoso.",
    "notas": {
@@ -966,7 +1011,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-46-amakha.webp",
-   "fotoInsp": "frascos/mp-46-inspiracao.webp"
+   "fotoInsp": "frascos/mp-46-inspiracao.webp",
+   "familiaDesc": "Floral Amadeirado"
   },
   {
    "id": "mp-47",
@@ -977,7 +1023,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Oriental Baunilha",
+   "familia": "Doce",
    "ocasiao": "Noturno",
    "vibe": "Envolvente, feminino e encantador com flor de maracujá e baunilha.",
    "notas": {
@@ -987,7 +1033,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-47-amakha.webp",
-   "fotoInsp": "frascos/mp-47-inspiracao.webp"
+   "fotoInsp": "frascos/mp-47-inspiracao.webp",
+   "familiaDesc": "Oriental Baunilha"
   },
   {
    "id": "mp-48",
@@ -998,7 +1045,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Frutado",
+   "familia": "Frutal",
    "ocasiao": "Noturno",
    "vibe": "Ousado e apaixonante com groselha vermelha, lichia e rosa sedutora.",
    "notas": {
@@ -1008,7 +1055,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-48-amakha.webp",
-   "fotoInsp": "frascos/mp-48-inspiracao.webp"
+   "fotoInsp": "frascos/mp-48-inspiracao.webp",
+   "familiaDesc": "Floral Frutado"
   },
   {
    "id": "mp-49",
@@ -1019,7 +1067,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Frutado",
+   "familia": "Floral",
    "ocasiao": "Dia e Noite",
    "vibe": "Dourado, icônico e ultra feminino — elegância clássica para qualquer momento.",
    "notas": {
@@ -1029,7 +1077,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-49-amakha.webp",
-   "fotoInsp": "frascos/mp-49-inspiracao.webp"
+   "fotoInsp": "frascos/mp-49-inspiracao.webp",
+   "familiaDesc": "Floral Frutado"
   },
   {
    "id": "mp-50",
@@ -1040,7 +1089,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Frutal",
+   "familia": "Frutal",
    "ocasiao": "Diurno",
    "vibe": "Solar, fresco e alegre com acorde salgado e flores brancas luminosas.",
    "notas": {
@@ -1050,7 +1099,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-50-amakha.webp",
-   "fotoInsp": "frascos/mp-50-inspiracao.webp"
+   "fotoInsp": "frascos/mp-50-inspiracao.webp",
+   "familiaDesc": "Floral Frutal"
   },
   {
    "id": "mp-51",
@@ -1071,7 +1121,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-51-amakha.webp",
-   "fotoInsp": "frascos/mp-51-inspiracao.webp"
+   "fotoInsp": "frascos/mp-51-inspiracao.webp",
+   "familiaDesc": "Floral"
   },
   {
    "id": "mp-52",
@@ -1082,7 +1133,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Oriental Baunilha",
+   "familia": "Doce",
    "ocasiao": "Noturno",
    "vibe": "Doce misterioso e jovem com bagas silvestres, caramelo e baunilha.",
    "notas": {
@@ -1092,7 +1143,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-52-amakha.webp",
-   "fotoInsp": "frascos/mp-52-inspiracao.webp"
+   "fotoInsp": "frascos/mp-52-inspiracao.webp",
+   "familiaDesc": "Oriental Baunilha"
   },
   {
    "id": "mp-53",
@@ -1103,7 +1155,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Frutado",
+   "familia": "Floral",
    "ocasiao": "Noturno",
    "vibe": "Glamouroso, vibrante e dourado com framboesa, flor de laranjeira e mel.",
    "notas": {
@@ -1113,7 +1165,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-53-amakha.webp",
-   "fotoInsp": "frascos/mp-53-inspiracao.webp"
+   "fotoInsp": "frascos/mp-53-inspiracao.webp",
+   "familiaDesc": "Floral Frutado"
   },
   {
    "id": "mp-54",
@@ -1124,7 +1177,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Ambarado",
+   "familia": "Floral",
    "ocasiao": "Dia e Noite",
    "vibe": "Sofisticado e marcante — lavanda francesa com flor de laranjeira e baunilha.",
    "notas": {
@@ -1134,7 +1187,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-54-amakha.webp",
-   "fotoInsp": "frascos/mp-54-inspiracao.webp"
+   "fotoInsp": "frascos/mp-54-inspiracao.webp",
+   "familiaDesc": "Floral Ambarado"
   },
   {
    "id": "mp-55",
@@ -1145,7 +1199,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Frutado",
+   "familia": "Frutal",
    "ocasiao": "Dia e Noite",
    "vibe": "Apaixonante, vibrante e romântico com frutas vermelhas e baunilha.",
    "notas": {
@@ -1155,7 +1209,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-55-amakha.webp",
-   "fotoInsp": "frascos/mp-55-inspiracao.webp"
+   "fotoInsp": "frascos/mp-55-inspiracao.webp",
+   "familiaDesc": "Floral Frutado"
   },
   {
    "id": "mp-56",
@@ -1166,7 +1221,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Oriental Baunilha",
+   "familia": "Doce",
    "ocasiao": "Noturno",
    "vibe": "Poção noturna intensa e afrodisíaca com rosa negra, pralinê e incenso.",
    "notas": {
@@ -1176,7 +1231,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-56-amakha.webp",
-   "fotoInsp": "frascos/mp-56-inspiracao.webp"
+   "fotoInsp": "frascos/mp-56-inspiracao.webp",
+   "familiaDesc": "Oriental Baunilha"
   },
   {
    "id": "mp-57",
@@ -1187,7 +1243,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Chipre Floral",
+   "familia": "Floral",
    "ocasiao": "Dia e Noite",
    "vibe": "Vibrante, chique e inesperado com pimenta rosa, jasmim e patchouli.",
    "notas": {
@@ -1197,7 +1253,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-57-amakha.webp",
-   "fotoInsp": "frascos/mp-57-inspiracao.webp"
+   "fotoInsp": "frascos/mp-57-inspiracao.webp",
+   "familiaDesc": "Chipre Floral"
   },
   {
    "id": "mp-58",
@@ -1208,7 +1265,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Amadeirado",
+   "familia": "Floral",
    "ocasiao": "Diurno",
    "vibe": "Elegância discreta, atalcada e limpa de alta perfumaria.",
    "notas": {
@@ -1218,7 +1275,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-58-amakha.webp",
-   "fotoInsp": "frascos/mp-58-inspiracao.webp"
+   "fotoInsp": "frascos/mp-58-inspiracao.webp",
+   "familiaDesc": "Floral Amadeirado"
   },
   {
    "id": "mp-59",
@@ -1229,7 +1287,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Amadeirado",
+   "familia": "Floral",
    "ocasiao": "Noturno",
    "vibe": "Contraste magnético entre flores brancas luminosas e notas amadeiradas escuras.",
    "notas": {
@@ -1239,7 +1297,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-59-amakha.webp",
-   "fotoInsp": "frascos/mp-59-inspiracao.webp"
+   "fotoInsp": "frascos/mp-59-inspiracao.webp",
+   "familiaDesc": "Floral Amadeirado"
   },
   {
    "id": "mp-60",
@@ -1250,7 +1309,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Amadeirado",
+   "familia": "Doce",
    "ocasiao": "Noturno",
    "vibe": "Rebelde, sensual e adocicado com cranberry, cacau e baunilha.",
    "notas": {
@@ -1260,7 +1319,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-60-amakha.webp",
-   "fotoInsp": "frascos/mp-60-inspiracao.webp"
+   "fotoInsp": "frascos/mp-60-inspiracao.webp",
+   "familiaDesc": "Floral Amadeirado"
   },
   {
    "id": "mp-61",
@@ -1271,7 +1331,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Ambarado Gourmand",
+   "familia": "Doce",
    "ocasiao": "Noturno",
    "vibe": "Viciante e moderno — café preto energético envolvido em baunilha doce.",
    "notas": {
@@ -1281,7 +1341,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-61-amakha.webp",
-   "fotoInsp": "frascos/mp-61-inspiracao.webp"
+   "fotoInsp": "frascos/mp-61-inspiracao.webp",
+   "familiaDesc": "Ambarado Gourmand"
   },
   {
    "id": "mp-62",
@@ -1292,7 +1353,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Aldeídico",
+   "familia": "Floral",
    "ocasiao": "Noturno",
    "vibe": "O maior ícone da perfumaria mundial — clássico eterno e sofisticado.",
    "notas": {
@@ -1302,7 +1363,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-62-amakha.webp",
-   "fotoInsp": "frascos/mp-62-inspiracao.webp"
+   "fotoInsp": "frascos/mp-62-inspiracao.webp",
+   "familiaDesc": "Floral Aldeídico"
   },
   {
    "id": "mp-63",
@@ -1313,7 +1375,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Ambarado Gourmand",
+   "familia": "Doce",
    "ocasiao": "Noturno",
    "vibe": "Caramelo sofisticado com toque atalcado e benjoim envolvente.",
    "notas": {
@@ -1323,7 +1385,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-63-amakha.webp",
-   "fotoInsp": "frascos/mp-63-inspiracao.webp"
+   "fotoInsp": "frascos/mp-63-inspiracao.webp",
+   "familiaDesc": "Ambarado Gourmand"
   },
   {
    "id": "mp-64",
@@ -1334,7 +1397,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Amadeirado",
+   "familia": "Floral",
    "ocasiao": "Diurno",
    "vibe": "Luminoso, envolvente e alegre com cítricos brilhantes, rosas e sândalo cremoso.",
    "notas": {
@@ -1344,7 +1407,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-64-amakha.webp",
-   "fotoInsp": "frascos/mp-64-inspiracao.webp"
+   "fotoInsp": "frascos/mp-64-inspiracao.webp",
+   "familiaDesc": "Floral Amadeirado"
   },
   {
    "id": "mp-65",
@@ -1355,7 +1419,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Frutado",
+   "familia": "Frutal",
    "ocasiao": "Dia e Noite",
    "vibe": "Nobre, frutado e feminino com morango silvestre, maracujá e baunilha.",
    "notas": {
@@ -1365,7 +1429,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-65-amakha.webp",
-   "fotoInsp": "frascos/mp-65-inspiracao.webp"
+   "fotoInsp": "frascos/mp-65-inspiracao.webp",
+   "familiaDesc": "Floral Frutado"
   },
   {
    "id": "mp-66",
@@ -1376,7 +1441,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Frutado",
+   "familia": "Frutal",
    "ocasiao": "Noturno",
    "vibe": "Intenso, apaixonante e real com morango, groselha e fundo ambarado.",
    "notas": {
@@ -1386,7 +1451,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-66-amakha.webp",
-   "fotoInsp": "frascos/mp-66-inspiracao.webp"
+   "fotoInsp": "frascos/mp-66-inspiracao.webp",
+   "familiaDesc": "Floral Frutado"
   },
   {
    "id": "mp-67",
@@ -1397,7 +1463,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Atalcado",
+   "familia": "Floral",
    "ocasiao": "Diurno",
    "vibe": "Confortável, delicado e poético como uma flor na cidade.",
    "notas": {
@@ -1407,7 +1473,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-67-amakha.webp",
-   "fotoInsp": "frascos/mp-67-inspiracao.webp"
+   "fotoInsp": "frascos/mp-67-inspiracao.webp",
+   "familiaDesc": "Floral Atalcado"
   },
   {
    "id": "mp-68",
@@ -1418,7 +1485,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Chipre Frutado",
+   "familia": "Frutal",
    "ocasiao": "Dia e Noite",
    "vibe": "Chique, moderno e licoroso com cassis, rosa de maio e baunilha.",
    "notas": {
@@ -1428,7 +1495,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-68-amakha.webp",
-   "fotoInsp": "frascos/mp-68-inspiracao.webp"
+   "fotoInsp": "frascos/mp-68-inspiracao.webp",
+   "familiaDesc": "Chipre Frutado"
   },
   {
    "id": "mp-69",
@@ -1439,7 +1507,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Amadeirado",
+   "familia": "Floral",
    "ocasiao": "Diurno",
    "vibe": "Forte e gracioso — bergamota fresca com lírio, ylang ylang e sândalo.",
    "notas": {
@@ -1449,7 +1517,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-69-amakha.webp",
-   "fotoInsp": "frascos/mp-69-inspiracao.webp"
+   "fotoInsp": "frascos/mp-69-inspiracao.webp",
+   "familiaDesc": "Floral Amadeirado"
   },
   {
    "id": "mp-70",
@@ -1460,7 +1529,7 @@ const PRODUTOS = {
    "genero": "feminino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Frutado",
+   "familia": "Frutal",
    "ocasiao": "Dia e Noite",
    "vibe": "Criativo, vibrante e espontâneo com frutas vermelhas, peônia e ambroxan.",
    "notas": {
@@ -1470,7 +1539,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-70-amakha.webp",
-   "fotoInsp": "frascos/mp-70-inspiracao.webp"
+   "fotoInsp": "frascos/mp-70-inspiracao.webp",
+   "familiaDesc": "Floral Frutado"
   },
   {
    "id": "mp-71",
@@ -1481,7 +1551,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Amadeirado Floral Almíscar",
+   "familia": "Fresco",
    "ocasiao": "Diurno",
    "vibe": "Urbano, limpo e magnético — perfeito para trabalho e dia a dia.",
    "notas": {
@@ -1491,7 +1561,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-71-amakha.webp",
-   "fotoInsp": "frascos/mp-71-inspiracao.webp"
+   "fotoInsp": "frascos/mp-71-inspiracao.webp",
+   "familiaDesc": "Amadeirado Floral Almíscar"
   },
   {
    "id": "mp-72",
@@ -1502,7 +1573,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Oriental Fougère",
+   "familia": "Especiado",
    "ocasiao": "Noturno",
    "vibe": "Sensual, envolvente e sedutor com baunilha, cardamomo e notas cítricas.",
    "notas": {
@@ -1512,7 +1583,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-72-amakha.webp",
-   "fotoInsp": "frascos/mp-72-inspiracao.webp"
+   "fotoInsp": "frascos/mp-72-inspiracao.webp",
+   "familiaDesc": "Oriental Fougère"
   },
   {
    "id": "mp-73",
@@ -1523,7 +1595,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Fougère Aromático",
+   "familia": "Especiado",
    "ocasiao": "Noturno",
    "vibe": "Intenso, festivo e noturno com absinto, lavanda e baunilha negra.",
    "notas": {
@@ -1533,7 +1605,8 @@ const PRODUTOS = {
    },
    "destaque": true,
    "foto": "frascos/mp-73-amakha.webp",
-   "fotoInsp": "frascos/mp-73-inspiracao.webp"
+   "fotoInsp": "frascos/mp-73-inspiracao.webp",
+   "familiaDesc": "Fougère Aromático"
   },
   {
    "id": "mp-74",
@@ -1544,7 +1617,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Oriental Amadeirado",
+   "familia": "Especiado",
    "ocasiao": "Noturno",
    "vibe": "Carismático e exclusivo para festas e noites marcantes.",
    "notas": {
@@ -1554,7 +1627,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-74-amakha.webp",
-   "fotoInsp": "frascos/mp-74-inspiracao.webp"
+   "fotoInsp": "frascos/mp-74-inspiracao.webp",
+   "familiaDesc": "Oriental Amadeirado"
   },
   {
    "id": "mp-75",
@@ -1565,7 +1639,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Fougère Aromático",
+   "familia": "Frutal",
    "ocasiao": "Diurno",
    "vibe": "Jovem, autêntico e vibrante com pera, gengibre, sálvia e couro.",
    "notas": {
@@ -1575,7 +1649,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-75-amakha.webp",
-   "fotoInsp": "frascos/mp-75-inspiracao.webp"
+   "fotoInsp": "frascos/mp-75-inspiracao.webp",
+   "familiaDesc": "Fougère Aromático"
   },
   {
    "id": "mp-76",
@@ -1586,7 +1661,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Aromático Aquático",
+   "familia": "Fresco",
    "ocasiao": "Diurno",
    "vibe": "Frescor marinho clássico, leve e revigorante para dias quentes.",
    "notas": {
@@ -1596,7 +1671,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-76-amakha.webp",
-   "fotoInsp": "frascos/mp-76-inspiracao.webp"
+   "fotoInsp": "frascos/mp-76-inspiracao.webp",
+   "familiaDesc": "Aromático Aquático"
   },
   {
    "id": "mp-77",
@@ -1607,7 +1683,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Ambarado Especiado",
+   "familia": "Especiado",
    "ocasiao": "Noturno",
    "vibe": "Sofisticado, acolhedor e elegante com couro, açúcar queimado e madeiras.",
    "notas": {
@@ -1617,7 +1693,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-77-amakha.webp",
-   "fotoInsp": "frascos/mp-77-inspiracao.webp"
+   "fotoInsp": "frascos/mp-77-inspiracao.webp",
+   "familiaDesc": "Ambarado Especiado"
   },
   {
    "id": "mp-78",
@@ -1628,7 +1705,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Floral Amadeirado Almíscar",
+   "familia": "Fresco",
    "ocasiao": "Dia e Noite",
    "vibe": "Compartilhável versátil, limpo e moderno com lavanda, ervas e almíscar.",
    "notas": {
@@ -1638,7 +1715,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-78-amakha.webp",
-   "fotoInsp": "frascos/mp-78-inspiracao.webp"
+   "fotoInsp": "frascos/mp-78-inspiracao.webp",
+   "familiaDesc": "Floral Amadeirado Almíscar"
   },
   {
    "id": "mp-79",
@@ -1649,7 +1727,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Amadeirado Especiado",
+   "familia": "Fresco",
    "ocasiao": "Diurno",
    "vibe": "Esportivo, energizante e elegante — excelente para calor e rotina ativa.",
    "notas": {
@@ -1659,7 +1737,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-79-amakha.webp",
-   "fotoInsp": "frascos/mp-79-inspiracao.webp"
+   "fotoInsp": "frascos/mp-79-inspiracao.webp",
+   "familiaDesc": "Amadeirado Especiado"
   },
   {
    "id": "mp-80",
@@ -1670,7 +1749,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Fougère Aromático",
+   "familia": "Especiado",
    "ocasiao": "Dia e Noite",
    "vibe": "Campeão absoluto de vendas — fresco, picante e magnético em qualquer ocasião.",
    "notas": {
@@ -1680,7 +1759,8 @@ const PRODUTOS = {
    },
    "destaque": true,
    "foto": "frascos/mp-80-amakha.webp",
-   "fotoInsp": "frascos/mp-80-inspiracao.webp"
+   "fotoInsp": "frascos/mp-80-inspiracao.webp",
+   "familiaDesc": "Fougère Aromático"
   },
   {
    "id": "mp-81",
@@ -1691,7 +1771,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Oriental Especiado",
+   "familia": "Especiado",
    "ocasiao": "Noturno",
    "vibe": "Clássico masculino intenso, marcante e viril com mel, tabaco e âmbar.",
    "notas": {
@@ -1701,7 +1781,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-81-amakha.webp",
-   "fotoInsp": "frascos/mp-81-inspiracao.webp"
+   "fotoInsp": "frascos/mp-81-inspiracao.webp",
+   "familiaDesc": "Oriental Especiado"
   },
   {
    "id": "mp-82",
@@ -1712,7 +1793,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Amadeirado Aromático",
+   "familia": "Amadeirado",
    "ocasiao": "Noturno",
    "vibe": "Sedutor e contemporâneo com lavanda, flor de laranjeira e cedro.",
    "notas": {
@@ -1722,7 +1803,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-82-amakha.webp",
-   "fotoInsp": "frascos/mp-82-inspiracao.webp"
+   "fotoInsp": "frascos/mp-82-inspiracao.webp",
+   "familiaDesc": "Amadeirado Aromático"
   },
   {
    "id": "mp-83",
@@ -1733,7 +1815,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Chipre Amadeirado",
+   "familia": "Amadeirado",
    "ocasiao": "Noturno",
    "vibe": "Clássico tradicional de presença firme com pinho, couro e tabaco.",
    "notas": {
@@ -1743,7 +1825,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-83-amakha.webp",
-   "fotoInsp": "frascos/mp-83-inspiracao.webp"
+   "fotoInsp": "frascos/mp-83-inspiracao.webp",
+   "familiaDesc": "Chipre Amadeirado"
   },
   {
    "id": "mp-84",
@@ -1754,7 +1837,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Ambarado Especiado",
+   "familia": "Especiado",
    "ocasiao": "Noturno",
    "vibe": "Moderno, ousado e envolvente com pimenta, sálvia, cacau e fava tonka.",
    "notas": {
@@ -1764,7 +1847,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-84-amakha.webp",
-   "fotoInsp": "frascos/mp-84-inspiracao.webp"
+   "fotoInsp": "frascos/mp-84-inspiracao.webp",
+   "familiaDesc": "Ambarado Especiado"
   },
   {
    "id": "mp-85",
@@ -1775,7 +1859,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Oriental",
+   "familia": "Especiado",
    "ocasiao": "Noturno",
    "vibe": "Clássico poderoso de alta fixação com mel, incenso e tabaco.",
    "notas": {
@@ -1785,7 +1869,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-85-amakha.webp",
-   "fotoInsp": "frascos/mp-85-inspiracao.webp"
+   "fotoInsp": "frascos/mp-85-inspiracao.webp",
+   "familiaDesc": "Oriental"
   },
   {
    "id": "mp-86",
@@ -1796,7 +1881,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Amadeirado Aromático",
+   "familia": "Frutal",
    "ocasiao": "Dia e Noite",
    "vibe": "Elegância casual urbana combinando manga gelada, sálvia e patchouli.",
    "notas": {
@@ -1806,7 +1891,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-86-amakha.webp",
-   "fotoInsp": "frascos/mp-86-inspiracao.webp"
+   "fotoInsp": "frascos/mp-86-inspiracao.webp",
+   "familiaDesc": "Amadeirado Aromático"
   },
   {
    "id": "mp-87",
@@ -1817,7 +1903,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Aromático Fougère",
+   "familia": "Fresco",
    "ocasiao": "Diurno",
    "vibe": "Liberdade e frescor aquático limpo ideal para dias quentes e trabalho.",
    "notas": {
@@ -1827,7 +1913,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-87-amakha.webp",
-   "fotoInsp": "frascos/mp-87-inspiracao.webp"
+   "fotoInsp": "frascos/mp-87-inspiracao.webp",
+   "familiaDesc": "Aromático Fougère"
   },
   {
    "id": "mp-88",
@@ -1838,7 +1925,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Amadeirado Aromático",
+   "familia": "Amadeirado",
    "ocasiao": "Dia e Noite",
    "vibe": "Sofisticação impecável do casual ao terno — frescor cítrico com incenso e cedro.",
    "notas": {
@@ -1848,7 +1935,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-88-amakha.webp",
-   "fotoInsp": "frascos/mp-88-inspiracao.webp"
+   "fotoInsp": "frascos/mp-88-inspiracao.webp",
+   "familiaDesc": "Amadeirado Aromático"
   },
   {
    "id": "mp-89",
@@ -1859,7 +1947,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Fougère Aromático",
+   "familia": "Especiado",
    "ocasiao": "Dia e Noite",
    "vibe": "Aconchegante, adocicado e magnético com cardamomo, castanha e baunilha.",
    "notas": {
@@ -1869,7 +1957,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-89-amakha.webp",
-   "fotoInsp": "frascos/mp-89-inspiracao.webp"
+   "fotoInsp": "frascos/mp-89-inspiracao.webp",
+   "familiaDesc": "Fougère Aromático"
   },
   {
    "id": "mp-90",
@@ -1880,7 +1969,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Cítrico Aromático",
+   "familia": "Cítrico",
    "ocasiao": "Diurno",
    "vibe": "Aromático esportivo limpo, moderno e revigorante.",
    "notas": {
@@ -1890,7 +1979,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-90-amakha.webp",
-   "fotoInsp": "frascos/mp-90-inspiracao.webp"
+   "fotoInsp": "frascos/mp-90-inspiracao.webp",
+   "familiaDesc": "Cítrico Aromático"
   },
   {
    "id": "mp-91",
@@ -1901,7 +1991,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Oriental Especiado",
+   "familia": "Especiado",
    "ocasiao": "Noturno",
    "vibe": "Elegante e sedutor para encontros e eventos noturnos.",
    "notas": {
@@ -1911,7 +2001,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-91-amakha.webp",
-   "fotoInsp": "frascos/mp-91-inspiracao.webp"
+   "fotoInsp": "frascos/mp-91-inspiracao.webp",
+   "familiaDesc": "Oriental Especiado"
   },
   {
    "id": "mp-92",
@@ -1922,7 +2013,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Amadeirado Aromático",
+   "familia": "Amadeirado",
    "ocasiao": "Dia e Noite",
    "vibe": "Futurista, energético e envolvente com limão, lavanda e baunilha cremosa.",
    "notas": {
@@ -1932,7 +2023,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-92-amakha.webp",
-   "fotoInsp": "frascos/mp-92-inspiracao.webp"
+   "fotoInsp": "frascos/mp-92-inspiracao.webp",
+   "familiaDesc": "Amadeirado Aromático"
   },
   {
    "id": "mp-93",
@@ -1943,7 +2035,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Aromático Fougère",
+   "familia": "Frutal",
    "ocasiao": "Dia e Noite",
    "vibe": "Clássico acessível e versátil com maçã vermelha, canela e baunilha.",
    "notas": {
@@ -1953,7 +2045,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-93-amakha.webp",
-   "fotoInsp": "frascos/mp-93-inspiracao.webp"
+   "fotoInsp": "frascos/mp-93-inspiracao.webp",
+   "familiaDesc": "Aromático Fougère"
   },
   {
    "id": "mp-94",
@@ -1964,7 +2057,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Amadeirado Floral Almíscar",
+   "familia": "Amadeirado",
    "ocasiao": "Dia e Noite",
    "vibe": "Inconfundível e poderoso com folha de violeta, couro e madeiras.",
    "notas": {
@@ -1974,7 +2067,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-94-amakha.webp",
-   "fotoInsp": "frascos/mp-94-inspiracao.webp"
+   "fotoInsp": "frascos/mp-94-inspiracao.webp",
+   "familiaDesc": "Amadeirado Floral Almíscar"
   },
   {
    "id": "mp-95",
@@ -1985,7 +2079,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Amadeirado Especiado",
+   "familia": "Especiado",
    "ocasiao": "Noturno",
    "vibe": "Icônico, sedutor e magnético com mandarina, canela, couro e âmbar.",
    "notas": {
@@ -1995,7 +2089,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-95-amakha.webp",
-   "fotoInsp": "frascos/mp-95-inspiracao.webp"
+   "fotoInsp": "frascos/mp-95-inspiracao.webp",
+   "familiaDesc": "Amadeirado Especiado"
   },
   {
    "id": "mp-96",
@@ -2006,7 +2101,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Amadeirado Gourmand",
+   "familia": "Doce",
    "ocasiao": "Dia e Noite",
    "vibe": "Luminoso e viciante com ameixa, avelã, mel e cedro.",
    "notas": {
@@ -2016,7 +2111,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-96-amakha.webp",
-   "fotoInsp": "frascos/mp-96-inspiracao.webp"
+   "fotoInsp": "frascos/mp-96-inspiracao.webp",
+   "familiaDesc": "Amadeirado Gourmand"
   },
   {
    "id": "mp-97",
@@ -2027,7 +2123,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Amadeirado Aquático",
+   "familia": "Fresco",
    "ocasiao": "Dia e Noite",
    "vibe": "Fresco, vitorioso e vibrante com notas marinhas, louro e âmbar cinzento.",
    "notas": {
@@ -2037,7 +2133,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-97-amakha.webp",
-   "fotoInsp": "frascos/mp-97-inspiracao.webp"
+   "fotoInsp": "frascos/mp-97-inspiracao.webp",
+   "familiaDesc": "Amadeirado Aquático"
   },
   {
    "id": "mp-98",
@@ -2048,7 +2145,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Oriental Especiado",
+   "familia": "Especiado",
    "ocasiao": "Noturno",
    "vibe": "Intenso, quente e carismático com rum, especiarias, couro e tabaco.",
    "notas": {
@@ -2058,7 +2155,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-98-amakha.webp",
-   "fotoInsp": "frascos/mp-98-inspiracao.webp"
+   "fotoInsp": "frascos/mp-98-inspiracao.webp",
+   "familiaDesc": "Oriental Especiado"
   },
   {
    "id": "mp-99",
@@ -2069,7 +2167,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Aromático Especiado",
+   "familia": "Especiado",
    "ocasiao": "Dia e Noite",
    "vibe": "Elegante e refinado com cardamomo, folha de violeta e canela.",
    "notas": {
@@ -2079,7 +2177,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-99-amakha.webp",
-   "fotoInsp": "frascos/mp-99-inspiracao.webp"
+   "fotoInsp": "frascos/mp-99-inspiracao.webp",
+   "familiaDesc": "Aromático Especiado"
   },
   {
    "id": "mp-100",
@@ -2090,7 +2189,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Ambarado Amadeirado",
+   "familia": "Amadeirado",
    "ocasiao": "Noturno",
    "vibe": "Noturno e sofisticado com acorde de whiskey, cardamomo e couro.",
    "notas": {
@@ -2100,7 +2199,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-100-amakha.webp",
-   "fotoInsp": "frascos/mp-100-inspiracao.webp"
+   "fotoInsp": "frascos/mp-100-inspiracao.webp",
+   "familiaDesc": "Ambarado Amadeirado"
   },
   {
    "id": "mp-101",
@@ -2111,7 +2211,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Oriental Fougère",
+   "familia": "Especiado",
    "ocasiao": "Noturno",
    "vibe": "Clássico doce masculino de projeção extrema e presença inesquecível.",
    "notas": {
@@ -2121,7 +2221,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-101-amakha.webp",
-   "fotoInsp": "frascos/mp-101-inspiracao.webp"
+   "fotoInsp": "frascos/mp-101-inspiracao.webp",
+   "familiaDesc": "Oriental Fougère"
   },
   {
    "id": "mp-102",
@@ -2132,7 +2233,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Aromático Fougère",
+   "familia": "Especiado",
    "ocasiao": "Noturno",
    "vibe": "Poderoso, clássico e marcante de personalidade tradicional.",
    "notas": {
@@ -2142,7 +2243,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-102-amakha.webp",
-   "fotoInsp": "frascos/mp-102-inspiracao.webp"
+   "fotoInsp": "frascos/mp-102-inspiracao.webp",
+   "familiaDesc": "Aromático Fougère"
   },
   {
    "id": "mp-103",
@@ -2153,7 +2255,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Fougère Aromático",
+   "familia": "Fresco",
    "ocasiao": "Diurno",
    "vibe": "Fresco, limpo e atemporal com sensação de banho tomado o dia todo.",
    "notas": {
@@ -2163,7 +2265,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-103-amakha.webp",
-   "fotoInsp": "frascos/mp-103-inspiracao.webp"
+   "fotoInsp": "frascos/mp-103-inspiracao.webp",
+   "familiaDesc": "Fougère Aromático"
   },
   {
    "id": "mp-104",
@@ -2174,7 +2277,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Fougère Aromático",
+   "familia": "Fresco",
    "ocasiao": "Diurno",
    "vibe": "Moderno, mediterrâneo e sedutor com notas aquáticas, ambroxan e incenso.",
    "notas": {
@@ -2184,7 +2287,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-104-amakha.webp",
-   "fotoInsp": "frascos/mp-104-inspiracao.webp"
+   "fotoInsp": "frascos/mp-104-inspiracao.webp",
+   "familiaDesc": "Fougère Aromático"
   },
   {
    "id": "mp-105",
@@ -2195,7 +2299,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Cítrico Aromático",
+   "familia": "Cítrico",
    "ocasiao": "Diurno",
    "vibe": "Cítrico dinâmico clássico e elegante para dias quentes e outono.",
    "notas": {
@@ -2205,7 +2309,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-105-amakha.webp",
-   "fotoInsp": "frascos/mp-105-inspiracao.webp"
+   "fotoInsp": "frascos/mp-105-inspiracao.webp",
+   "familiaDesc": "Cítrico Aromático"
   },
   {
    "id": "mp-106",
@@ -2216,7 +2321,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Amadeirado Seco",
+   "familia": "Amadeirado",
    "ocasiao": "Noturno",
    "vibe": "Inspirado na alta perfumaria de nicho: amadeirado seco, exótico e luxuoso.",
    "notas": {
@@ -2226,7 +2331,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-106-amakha.webp",
-   "fotoInsp": "frascos/mp-106-inspiracao.webp"
+   "fotoInsp": "frascos/mp-106-inspiracao.webp",
+   "familiaDesc": "Amadeirado Seco"
   },
   {
    "id": "mp-107",
@@ -2237,7 +2343,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Fougère Aromático",
+   "familia": "Fresco",
    "ocasiao": "Dia e Noite",
    "vibe": "Limpo, elegante e confiante — ideal para rotina executiva e encontros.",
    "notas": {
@@ -2247,7 +2353,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-107-amakha.webp",
-   "fotoInsp": "frascos/mp-107-inspiracao.webp"
+   "fotoInsp": "frascos/mp-107-inspiracao.webp",
+   "familiaDesc": "Fougère Aromático"
   },
   {
    "id": "mp-108",
@@ -2258,7 +2365,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Amadeirado Especiado",
+   "familia": "Especiado",
    "ocasiao": "Noturno",
    "vibe": "O rei dos encontros noturnos: cardamomo envolvente, lavanda e cedro.",
    "notas": {
@@ -2268,7 +2375,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-108-amakha.webp",
-   "fotoInsp": "frascos/mp-108-inspiracao.webp"
+   "fotoInsp": "frascos/mp-108-inspiracao.webp",
+   "familiaDesc": "Amadeirado Especiado"
   },
   {
    "id": "mp-109",
@@ -2279,7 +2387,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Fougère Aromático",
+   "familia": "Fresco",
    "ocasiao": "Diurno",
    "vibe": "Esportivo fresco clássico com hortelã, notas marinhas e madeiras limpas.",
    "notas": {
@@ -2289,7 +2397,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-109-amakha.webp",
-   "fotoInsp": "frascos/mp-109-inspiracao.webp"
+   "fotoInsp": "frascos/mp-109-inspiracao.webp",
+   "familiaDesc": "Fougère Aromático"
   },
   {
    "id": "mp-110",
@@ -2300,7 +2409,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Ambarado Amadeirado",
+   "familia": "Doce",
    "ocasiao": "Noturno",
    "vibe": "Magnético e viciante com sálvia, caramelo torrado e vetiver.",
    "notas": {
@@ -2310,7 +2419,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-110-amakha.webp",
-   "fotoInsp": "frascos/mp-110-inspiracao.webp"
+   "fotoInsp": "frascos/mp-110-inspiracao.webp",
+   "familiaDesc": "Ambarado Amadeirado"
   },
   {
    "id": "mp-111",
@@ -2321,7 +2431,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Amadeirado Especiado",
+   "familia": "Amadeirado",
    "ocasiao": "Dia e Noite",
    "vibe": "Clássico corporativo e casual versátil com maçã, canela e sândalo.",
    "notas": {
@@ -2331,7 +2441,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-111-amakha.webp",
-   "fotoInsp": "frascos/mp-111-inspiracao.webp"
+   "fotoInsp": "frascos/mp-111-inspiracao.webp",
+   "familiaDesc": "Amadeirado Especiado"
   },
   {
    "id": "mp-112",
@@ -2342,7 +2453,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Amadeirado Especiado",
+   "familia": "Frutal",
    "ocasiao": "Dia e Noite",
    "vibe": "Energético e vibrante com frutas vermelhas, açafrão e café.",
    "notas": {
@@ -2352,7 +2463,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-112-amakha.webp",
-   "fotoInsp": "frascos/mp-112-inspiracao.webp"
+   "fotoInsp": "frascos/mp-112-inspiracao.webp",
+   "familiaDesc": "Amadeirado Especiado"
   },
   {
    "id": "mp-113",
@@ -2363,7 +2475,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Fougère Ambarado",
+   "familia": "Especiado",
    "ocasiao": "Dia e Noite",
    "vibe": "Clássico irresistível de hortelã fresca, lavanda e baunilha cremosa.",
    "notas": {
@@ -2373,7 +2485,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-113-amakha.webp",
-   "fotoInsp": "frascos/mp-113-inspiracao.webp"
+   "fotoInsp": "frascos/mp-113-inspiracao.webp",
+   "familiaDesc": "Fougère Ambarado"
   },
   {
    "id": "mp-114",
@@ -2384,7 +2497,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Amadeirado Aromático",
+   "familia": "Especiado",
    "ocasiao": "Dia e Noite",
    "vibe": "Confortável, moderno e elegante com gengibre, pimenta e camurça.",
    "notas": {
@@ -2394,7 +2507,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-114-amakha.webp",
-   "fotoInsp": "frascos/mp-114-inspiracao.webp"
+   "fotoInsp": "frascos/mp-114-inspiracao.webp",
+   "familiaDesc": "Amadeirado Aromático"
   },
   {
    "id": "mp-115",
@@ -2405,7 +2519,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Ambarado Amadeirado",
+   "familia": "Doce",
    "ocasiao": "Noturno",
    "vibe": "Jovem, doce e especiado com limão, pralinê e âmbar negro.",
    "notas": {
@@ -2415,7 +2529,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-115-amakha.webp",
-   "fotoInsp": "frascos/mp-115-inspiracao.webp"
+   "fotoInsp": "frascos/mp-115-inspiracao.webp",
+   "familiaDesc": "Ambarado Amadeirado"
   },
   {
    "id": "mp-116",
@@ -2426,7 +2541,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Fougère Aromático",
+   "familia": "Amadeirado",
    "ocasiao": "Dia e Noite",
    "vibe": "Sóbrio, clássico e viril — ícone da perfumaria masculina atemporal.",
    "notas": {
@@ -2436,7 +2551,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-116-amakha.webp",
-   "fotoInsp": "frascos/mp-116-inspiracao.webp"
+   "fotoInsp": "frascos/mp-116-inspiracao.webp",
+   "familiaDesc": "Fougère Aromático"
   },
   {
    "id": "mp-117",
@@ -2447,7 +2563,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Amadeirado Aromático",
+   "familia": "Amadeirado",
    "ocasiao": "Dia e Noite",
    "vibe": "Aventureiro e sofisticado com bergamota fresca, vetiver e ambroxan.",
    "notas": {
@@ -2457,7 +2573,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-117-amakha.webp",
-   "fotoInsp": "frascos/mp-117-inspiracao.webp"
+   "fotoInsp": "frascos/mp-117-inspiracao.webp",
+   "familiaDesc": "Amadeirado Aromático"
   },
   {
    "id": "mp-118",
@@ -2468,7 +2585,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Amadeirado Especiado",
+   "familia": "Especiado",
    "ocasiao": "Dia e Noite",
    "vibe": "Vibrante, ousado e moderno com limão, gengibre e fava tonka.",
    "notas": {
@@ -2478,7 +2595,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-118-amakha.webp",
-   "fotoInsp": "frascos/mp-118-inspiracao.webp"
+   "fotoInsp": "frascos/mp-118-inspiracao.webp",
+   "familiaDesc": "Amadeirado Especiado"
   },
   {
    "id": "mp-119",
@@ -2489,7 +2607,7 @@ const PRODUTOS = {
    "genero": "masculino",
    "arabe": false,
    "preco": 35,
-   "familia": "Chipre Frutado",
+   "familia": "Frutal",
    "ocasiao": "Dia e Noite",
    "vibe": "Prestígio máximo: abacaxi fresco, vidoeiro esfumaçado e almíscar.",
    "notas": {
@@ -2499,7 +2617,8 @@ const PRODUTOS = {
    },
    "destaque": false,
    "foto": "frascos/mp-119-amakha.webp",
-   "fotoInsp": "frascos/mp-119-inspiracao.webp"
+   "fotoInsp": "frascos/mp-119-inspiracao.webp",
+   "familiaDesc": "Chipre Frutado"
   }
  ],
  "extras": [
