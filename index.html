@@ -80,6 +80,30 @@
   .card select{width:100%;margin-top:8px;background:var(--preto2);color:var(--creme);border:1px solid var(--linha);border-radius:10px;padding:9px}
   .vazio{color:var(--suave);text-align:center;padding:38px 10px;font-size:15px}
 
+  /* ---------- mais vendidos (carrossel infinito) ---------- */
+  .carrossel{overflow:hidden;margin:2px -16px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+  .carrossel-trilha{display:flex;gap:14px;width:max-content;padding:6px 16px 12px;animation:rolar 55s linear infinite}
+  .carrossel:hover .carrossel-trilha,.carrossel.tocado .carrossel-trilha{animation-play-state:paused}
+  @keyframes rolar{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .carrossel .card{flex:0 0 218px}
+  @media(max-width:480px){.carrossel .card{flex-basis:186px}}
+
+  /* ---------- cartões de categoria ---------- */
+  .cats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(min-width:720px){.cats{grid-template-columns:repeat(3,1fr)}}
+  .cat{background:linear-gradient(160deg,var(--cartao),var(--preto2));border:1px solid var(--linha);border-radius:18px;padding:20px 16px;text-align:left;color:var(--creme);display:flex;flex-direction:column;gap:5px;width:100%}
+  .cat:active{transform:scale(.98)}
+  .cat .icone{font-size:26px;line-height:1}
+  .cat b{font-family:'Cormorant Garamond',serif;font-size:23px;font-weight:600;color:var(--dourado2);line-height:1.05}
+  .cat span{font-size:12.5px;color:var(--suave)}
+  .cat.grande{grid-column:1/-1;flex-direction:row;align-items:center;gap:14px}
+  .cat.grande .icone{font-size:32px}
+  .cat.grande .txt{display:flex;flex-direction:column;gap:4px}
+  .cat.grande .qtd{margin-left:auto;text-align:right;white-space:nowrap}
+
+  /* ---------- vista de categoria ---------- */
+  .btn-voltar{background:none;border:1px solid var(--dourado);color:var(--dourado2);border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;margin-bottom:4px}
+
   /* ---------- rodapé ---------- */
   footer{border-top:1px solid var(--linha);padding:28px 16px 110px;text-align:center;color:var(--suave);font-size:13.5px;line-height:1.7}
   footer a{color:var(--dourado2);text-decoration:none;font-weight:600}
@@ -158,25 +182,32 @@
   <span class="selo">Sob encomenda · Sertãozinho/SP</span>
 </section>
 
-<div class="busca-wrap">
+<div class="busca-wrap" id="busca-wrap" style="display:none">
   <div class="busca-in">
     <div class="busca"><span>🔎</span><input id="campo-busca" type="search" placeholder="Buscar perfume ou inspiração… ex.: Good Girl, GD, floral" oninput="renderizar()"></div>
     <div class="chips" id="chips">
-      <button class="chip ativo" data-filtro="todos" onclick="setFiltro('todos')">Todos</button>
-      <button class="chip" data-filtro="feminino" onclick="setFiltro('feminino')">Femininos</button>
-      <button class="chip" data-filtro="masculino" onclick="setFiltro('masculino')">Masculinos</button>
-      <button class="chip" data-filtro="arabe" onclick="setFiltro('arabe')">Linha Árabe</button>
-      <button class="chip" data-filtro="Diurno" onclick="setFiltro('Diurno')">Para o dia</button>
-      <button class="chip" data-filtro="Noturno" onclick="setFiltro('Noturno')">Para a noite</button>
-      <button class="chip" data-filtro="extras" onclick="setFiltro('extras')">Mais May Parfum</button>
+      <button class="chip ativo" data-ocasiao="todos" onclick="setOcasiao('todos')">Todos</button>
+      <button class="chip" data-ocasiao="Diurno" onclick="setOcasiao('Diurno')">Para o dia</button>
+      <button class="chip" data-ocasiao="Noturno" onclick="setOcasiao('Noturno')">Para a noite</button>
     </div>
   </div>
 </div>
 
-<main>
+<main id="vista-home">
+  <div class="secao-titulo"><h2>Mais vendidos</h2><span>os queridinhos</span></div>
+  <p class="secao-sub">As inspirações mais famosas e procuradas. O carrossel desliza sozinho — toque e segure pra parar e olhar com calma.</p>
+  <div class="carrossel" id="carrossel"><div class="carrossel-trilha" id="carrossel-trilha"></div></div>
+
+  <div class="secao-titulo"><h2>Catálogo</h2><span>escolha por onde começar</span></div>
+  <p class="secao-sub">Toque numa categoria pra ver só os produtos dela — sem rolar a lista inteira.</p>
+  <div class="cats" id="cats"></div>
+</main>
+
+<main id="vista-categoria" style="display:none">
+  <button class="btn-voltar" onclick="voltarInicio()">← Voltar ao início</button>
   <div id="secao-perfumes">
-    <div class="secao-titulo"><h2>Perfumes 15ml</h2><span id="contador"></span></div>
-    <p class="secao-sub">Frasco de bolso pra levar na bolsa e reaplicar onde estiver. Clássicos <b>R$ 35</b> · Linha Árabe <b>R$ 50</b>.</p>
+    <div class="secao-titulo"><h2 id="vista-titulo">Catálogo</h2><span id="contador"></span></div>
+    <p class="secao-sub" id="vista-sub"></p>
     <div class="grade" id="grade-perfumes"></div>
     <div class="vazio" id="vazio-perfumes" style="display:none">Nenhum perfume encontrado com essa busca. Tente o nome da inspiração, como "Good Girl".</div>
   </div>
@@ -274,7 +305,19 @@
 const WA = PRODUTOS.whatsapp;
 const fmt = v => 'R$ ' + v.toFixed(2).replace('.', ',');
 const norm = s => (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-let filtro = 'todos';
+/* Mais vendidos: escolhidos pela popularidade da fragrância de inspiração
+   (best-sellers mundiais e virais no Brasil), misturando femininos,
+   masculinos e linha árabe. Sem dados de venda próprios por enquanto. */
+const MAIS_VENDIDOS = ['mp-42','mp-29','mp-7','mp-61','mp-19','mp-80','mp-95','mp-73','mp-1','mp-3'];
+let vista = 'home';
+let ocasiaoFiltro = 'todos';
+const VISTAS = {
+  completo:  { titulo: 'Catálogo completo', sub: 'Todos os perfumes de 15ml — e, no fim da página, os demais produtos May Parfum. Clássicos R$ 35 · Linha Árabe R$ 50.' },
+  feminino:  { titulo: 'Femininos', sub: 'Perfumes de 15ml femininos, frasco de bolso pra levar na bolsa. Clássicos R$ 35 · Linha Árabe R$ 50.' },
+  masculino: { titulo: 'Masculinos', sub: 'Perfumes de 15ml masculinos. Clássicos R$ 35 · Linha Árabe R$ 50.' },
+  arabe:     { titulo: 'Linha Árabe', sub: 'Fragrâncias árabes intensas e marcantes — R$ 50, sob encomenda.' },
+  extras:    { titulo: 'Mais May Parfum', sub: 'Elixir, perfume 100ml, corpo e cabelo. Dá pra misturar com os perfumes de 15ml na mesma sacola.' }
+};
 let sacola = [];
 try { sacola = JSON.parse(localStorage.getItem('mp-previa-sacola') || '[]'); } catch(e){ sacola = []; }
 
@@ -315,11 +358,32 @@ function remover(c){ sacola = sacola.filter(i => i.chave !== c); salvar(); atual
 function totalSacola(){ return sacola.reduce((s, i) => { const l = linhaDaSacola(i); return l ? s + l.preco * i.qtd : s; }, 0); }
 function itensSacola(){ return sacola.reduce((s, i) => s + i.qtd, 0); }
 
-function setFiltro(f){
-  filtro = f;
-  document.querySelectorAll('.chip').forEach(ch => ch.classList.toggle('ativo', ch.dataset.filtro === f));
+function setOcasiao(f){
+  ocasiaoFiltro = f;
+  document.querySelectorAll('.chip').forEach(ch => ch.classList.toggle('ativo', ch.dataset.ocasiao === f));
   renderizar();
-  if(f === 'extras') document.getElementById('secao-extras').scrollIntoView({ behavior:'smooth' });
+}
+
+function abrirVista(v){
+  vista = v;
+  ocasiaoFiltro = 'todos';
+  document.querySelectorAll('.chip').forEach(ch => ch.classList.toggle('ativo', ch.dataset.ocasiao === 'todos'));
+  document.getElementById('vista-home').style.display = 'none';
+  document.getElementById('vista-categoria').style.display = 'block';
+  document.getElementById('busca-wrap').style.display = 'block';
+  document.getElementById('vista-titulo').textContent = VISTAS[v].titulo;
+  document.getElementById('vista-sub').textContent = VISTAS[v].sub;
+  window.scrollTo({ top: 0 });
+  renderizar();
+}
+
+function voltarInicio(){
+  vista = 'home';
+  document.getElementById('vista-categoria').style.display = 'none';
+  document.getElementById('busca-wrap').style.display = 'none';
+  document.getElementById('vista-home').style.display = 'block';
+  window.scrollTo({ top: 0 });
+  renderizar();
 }
 
 function combina(p, q){
@@ -328,33 +392,61 @@ function combina(p, q){
   return q.split(/\s+/).filter(Boolean).every(t => alvo.includes(t));
 }
 
+function cardPerfume(p){
+  const n = qtdNaSacola(p.id, '');
+  return `<article class="card">
+    <div class="foto" onclick="abrirDetalhe('${p.id}')"><img loading="lazy" src="${p.foto}" alt="Frasco Amakha Paris ${p.nome} 15ml">${p.arabe ? '<span class="selo-arabe">LINHA ÁRABE</span>' : ''}</div>
+    <div class="corpo">
+      <h3>${p.nome}</h3>
+      <p class="ref">Inspirado em <b>${p.ref}</b></p>
+      <p class="meta">${p.familia} · ${p.ocasiao === 'Dia e Noite' ? 'Dia e noite' : p.ocasiao}</p>
+      <div class="preco">${fmt(p.preco)}<small>sob encomenda</small></div>
+      ${n === 0
+        ? `<button class="btn-add" onclick="adicionar('${p.id}','')">Adicionar à sacola</button>`
+        : `<div class="stepper"><button onclick="mudarQtd('${chave(p.id,'')}',-1)" aria-label="Diminuir">−</button><span class="n">${n} na sacola</span><button onclick="mudarQtd('${chave(p.id,'')}',1)" aria-label="Aumentar">+</button></div>`}
+    </div>
+  </article>`;
+}
+
+function renderizarCarrossel(){
+  const itens = MAIS_VENDIDOS.map(id => PRODUTOS.perfumes.find(p => p.id === id)).filter(Boolean);
+  const html = itens.map(cardPerfume).join('');
+  /* a trilha é duplicada pra o loop infinito não ter buraco */
+  document.getElementById('carrossel-trilha').innerHTML = html + html;
+}
+
+function renderizarCategorias(){
+  const total = PRODUTOS.perfumes.length + PRODUTOS.extras.length;
+  const fem = PRODUTOS.perfumes.filter(p => p.genero === 'feminino').length;
+  const masc = PRODUTOS.perfumes.filter(p => p.genero === 'masculino').length;
+  const arab = PRODUTOS.perfumes.filter(p => p.arabe).length;
+  document.getElementById('cats').innerHTML = `
+    <button class="cat grande" onclick="abrirVista('completo')"><span class="icone">📖</span><span class="txt"><b>Catálogo completo</b><span>perfumes, elixir, corpo e cabelo</span></span><span class="qtd">${total} produtos →</span></button>
+    <button class="cat" onclick="abrirVista('feminino')"><span class="icone">🌸</span><b>Femininos</b><span>${fem} perfumes 15ml</span></button>
+    <button class="cat" onclick="abrirVista('masculino')"><span class="icone">🕶️</span><b>Masculinos</b><span>${masc} perfumes 15ml</span></button>
+    <button class="cat" onclick="abrirVista('arabe')"><span class="icone">🌙</span><b>Linha Árabe</b><span>${arab} fragrâncias intensas</span></button>
+    <button class="cat" onclick="abrirVista('extras')"><span class="icone">✨</span><b>Mais May Parfum</b><span>${PRODUTOS.extras.length} produtos · elixir, 100ml, corpo e cabelo</span></button>`;
+}
+
 function renderizar(){
+  renderizarCarrossel();
+  if(vista === 'home') return;
+  const soExtras = vista === 'extras';
+  document.getElementById('secao-perfumes').style.display = soExtras ? 'none' : 'block';
+  document.getElementById('secao-extras').style.display = (vista === 'completo' || soExtras) ? 'block' : 'none';
+  if(soExtras){ renderizarExtras(); return; }
   const q = norm(document.getElementById('campo-busca').value.trim());
   const grade = document.getElementById('grade-perfumes');
   let lista = PRODUTOS.perfumes;
-  if(filtro === 'feminino') lista = lista.filter(p => p.genero === 'feminino');
-  else if(filtro === 'masculino') lista = lista.filter(p => p.genero === 'masculino');
-  else if(filtro === 'arabe') lista = lista.filter(p => p.arabe);
-  else if(filtro === 'Diurno' || filtro === 'Noturno') lista = lista.filter(p => p.ocasiao === filtro || p.ocasiao === 'Dia e Noite');
+  if(vista === 'feminino') lista = lista.filter(p => p.genero === 'feminino');
+  else if(vista === 'masculino') lista = lista.filter(p => p.genero === 'masculino');
+  else if(vista === 'arabe') lista = lista.filter(p => p.arabe);
+  if(ocasiaoFiltro === 'Diurno' || ocasiaoFiltro === 'Noturno') lista = lista.filter(p => p.ocasiao === ocasiaoFiltro || p.ocasiao === 'Dia e Noite');
   lista = lista.filter(p => combina(p, q));
   document.getElementById('contador').textContent = lista.length + (lista.length === 1 ? ' perfume' : ' perfumes');
   document.getElementById('vazio-perfumes').style.display = lista.length ? 'none' : 'block';
-  grade.innerHTML = lista.map(p => {
-    const n = qtdNaSacola(p.id, '');
-    return `<article class="card">
-      <div class="foto" onclick="abrirDetalhe('${p.id}')"><img loading="lazy" src="${p.foto}" alt="Frasco Amakha Paris ${p.nome} 15ml">${p.arabe ? '<span class="selo-arabe">LINHA ÁRABE</span>' : ''}</div>
-      <div class="corpo">
-        <h3>${p.nome}</h3>
-        <p class="ref">Inspirado em <b>${p.ref}</b></p>
-        <p class="meta">${p.familia} · ${p.ocasiao === 'Dia e Noite' ? 'Dia e noite' : p.ocasiao}</p>
-        <div class="preco">${fmt(p.preco)}<small>sob encomenda</small></div>
-        ${n === 0
-          ? `<button class="btn-add" onclick="adicionar('${p.id}','')">Adicionar à sacola</button>`
-          : `<div class="stepper"><button onclick="mudarQtd('${chave(p.id,'')}',-1)" aria-label="Diminuir">−</button><span class="n">${n} na sacola</span><button onclick="mudarQtd('${chave(p.id,'')}',1)" aria-label="Aumentar">+</button></div>`}
-      </div>
-    </article>`;
-  }).join('');
-  renderizarExtras();
+  grade.innerHTML = lista.map(cardPerfume).join('');
+  if(vista === 'completo') renderizarExtras();
 }
 
 function renderizarExtras(){
@@ -545,6 +637,10 @@ function mostrarToast(txt){
 ['f-nome','f-fone','f-endereco','f-obs'].forEach(id => {
   document.addEventListener('input', e => { if(e.target.id === id && document.getElementById('sacola').classList.contains('aberta')) atualizarSacola(); });
 });
+const carrosselEl = document.getElementById('carrossel');
+carrosselEl.addEventListener('touchstart', () => carrosselEl.classList.add('tocado'), { passive: true });
+carrosselEl.addEventListener('touchend', () => setTimeout(() => carrosselEl.classList.remove('tocado'), 1500), { passive: true });
+renderizarCategorias();
 renderizar();
 atualizarTudo();
 </script>
